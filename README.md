@@ -168,37 +168,3 @@ The example within-sensor median contrasts were about **8.16 dB** (P-band HH–H
 **Meaning:** P-band processing and multi-sensor visualization are feasible, but **no sensor-superiority or validated flooded-vegetation claim** follows from these observations on different dates.
 
 *Data: [polarization contrasts](docs/assets/tables/biomass_2026/biomass_08W_polarization_contrasts.csv) · [cross-sensor statistics](docs/assets/tables/biomass_2026/biomass_08W_cross_sensor_statistics.csv) · [processor comparison](docs/assets/tables/biomass_2026/biomass_08S_matched_gamma0_processor_comparison.csv).*
-
-## 3. Limitations — and why they matter
-
-| Limitation | Why it matters, in simple language |
-|---|---|
-| **No independent water-class reference labels** | Dark radar pixels can be open water, wet ground or other surfaces. We cannot report reliable flooded area, accuracy or flood severity. |
-| **Study-area boundary has uncertain provenance** | The selected polygon is an analysis window, not necessarily the full wetland or an official administrative/ECA outline; total-area comparisons depend on this choice. |
-| **Radar thresholds and observation geometry** | Changing the VV cutoff from −19 to −15 dB can reverse the apparent direction of an event. Ascending and descending passes must not be assumed interchangeable. |
-| **Acquisitions occur on separate days** | Large changes between scenes do not tell us the exact onset date, maximum water level or duration between observations. |
-| **Incomplete upstream hydrology** | Local rainfall alone cannot distinguish catchment inflow, river backwater, storage and other processes. No suitable historical gauge-based stage–area analysis was completed. |
-| **Cloudy optical reference images** | Some critical monsoon dates cannot be independently checked using the Sentinel-2 observations examined. |
-| **Sparse monsoon methane data** | Missing XCH₄ retrievals mean a weak available-month correlation cannot establish the wet-season methane response. |
-| **XCH₄ is not emission flux** | Atmospheric concentration also depends on wind, transport, retrieval error and other sources. A hypothetical box model is not a methane measurement. |
-| **P-band and C-band images differ in date, geometry and polarization** | Descriptive differences cannot show that one satellite is better at detecting flooding without matched reference labels. |
-| **Exploratory models and limited years** | Correlations selected after comparison and seven held-out years do not guarantee causal relationships or reliable prediction in new events. |
-
-**The main research conclusion:** Satellite radar reveals large seasonal and event-scale changes at Hakaluki Haor, but the numerical “low-backscatter extent” is not the same as independently verified inundation. Rainfall associations, methane observations and P-band comparisons are informative only within these measurement limits.
-
-## 4. Research materials and reproducibility
-
-| Component | Notebooks | Data and figures |
-|---|---|---|
-| Study-area setup and earlier workflows | [00–08 folder](notebooks/) | [Boundary documentation](data/boundary/BOUNDARY_README.md) |
-| 2019–2025 monthly radar screening | [09](notebooks/09_inundation_dynamics_2019_2025_QA_v3_export_fixed.ipynb) | [Tables](docs/assets/tables/analysis_2019_2025/) · [Figures](docs/assets/figures/analysis_2019_2025/) |
-| Hydroclimate and held-out evaluation | [10](notebooks/10_hydroclimatic_controls_2019_2025.ipynb) | [Full findings](research_docs/FINDINGS_2019_2025_AND_LIMITATIONS.md) |
-| Atmospheric methane QA | [11](notebooks/11_tropomi_methane_qa_2019_2025.ipynb) | [QA manifest](docs/assets/tables/analysis_2019_2025/methane11_qa_manifest.json) |
-| Scene-level acquisition dynamics | [12](notebooks/12_scene_level_wetland_dynamics_2022_2025.ipynb) | [94-scene table](docs/assets/tables/analysis_2019_2025/scene12_S1_per_acquisition_2022_2025.csv) |
-| Radiometry, paired maps and chronology | [13A–13C](notebooks/) | [Tables](docs/assets/tables/analysis13/) · [Figures](docs/assets/figures/analysis13/) |
-| Hydrology, reference feasibility, methane scenarios | [13D–13F](notebooks/) | [Availability and scenario outputs](docs/assets/tables/analysis13/) |
-| ESA Biomass 2026 pilot | [08 feasibility workflow](notebooks/08_biomass_pband_feasibility.ipynb) | [Biomass data](docs/assets/tables/biomass_2026/) · [Figures](docs/assets/figures/biomass_2026/) |
-
-**Documentation:** [Detailed results and non-findings](research_docs/FINDINGS_2019_2025_AND_LIMITATIONS.md) · [Methods and limitations](research_docs/METHODS_AND_LIMITATIONS.md) · [Data provenance](research_docs/DATA_DICTIONARY_AND_PROVENANCE.md) · [Analysis 13 publication status](research_docs/reports/ANALYSIS13_PUBLICATION_STATUS.md).
-
-The repository retains earlier exploratory outputs for **traceability**, including maps made with older screening definitions. They are not interchangeable with the corrected Notebook 09 or per-scene Analysis 13 products. The presence of code and results does not mean the study has been independently reproduced or scientifically validated.
