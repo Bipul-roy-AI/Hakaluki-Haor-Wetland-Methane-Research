@@ -50,14 +50,6 @@ The project uses a **candidate analysis boundary of about 172 km²**. This is th
 | [Sentinel-5P TROPOMI CH₄](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S5P_OFFL_L3_CH4) | Atmospheric-column methane concentration (XCH₄) | XCH₄ is not a wetland emission rate or methane flux. |
 | ESA Biomass P-band | A separate 2026 radar-processing and visualization pilot | The images were acquired on different dates from the comparison sensors and are not a matched validation experiment. |
 
-### Boundary and area note
-
-The source and exact mapping definition of the project boundary have not been independently confirmed. All area figures in this README refer to the selected analysis domain and its valid raster support. They should not be presented as an official total area for Hakaluki Haor.
-
-- [Boundary audit map](docs/assets/figures/hakaluki_boundary_audit_map.png)
-- [Boundary documentation](data/boundary/BOUNDARY_README.md)
-- [Candidate boundary files](data/boundary/)
-
 ## Main findings
 
 ### 1. The radar screening signal has a strong seasonal pattern
