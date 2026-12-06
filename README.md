@@ -58,34 +58,6 @@ The source and exact mapping definition of the project boundary have not been in
 - [Boundary documentation](data/boundary/BOUNDARY_README.md)
 - [Candidate boundary files](data/boundary/)
 
-## Methods in simple terms
-
-### Monthly radar screening (2019–2025)
-
-Notebook 09 selected Sentinel-1 ascending relative orbit 41 and used 214 scenes across 84 months. The main monthly series contains observations for **84 of 84 months**. A nominal VV backscatter threshold of **−17 dB** was used to count pixels with low radar return. The −19 dB and −15 dB thresholds were also tested to see how sensitive the result was to the chosen cutoff.
-
-The term **low-VV area** is used throughout. It means the area of pixels meeting the radar screening rule—not a measured flooded area.
-
-### Rainfall and temperature analysis
-
-Notebook 10 compared monthly low-VV screening with CHIRPS rainfall and ERA5-Land temperature. It examined rainfall in the same month and earlier months, removed the usual seasonal pattern for some comparisons, and tested model performance by holding out one year at a time.
-
-### Individual-scene analysis (2022–2025)
-
-Notebooks 12 and 13A–13C examined 94 Sentinel-1 acquisitions and 86 within-orbit intervals. Six selected scene pairs were compared on a shared 30 m grid, using pixels valid in both scenes. The maps show changes in radar backscatter and in the number of pixels that pass the low-VV threshold.
-
-### Optical reference checks
-
-Notebooks 13E searched Sentinel-2 observations and assessed the usable coverage of 550 fixed diagnostic points. Same-date overlapping tiles were checked without counting the same point more than once. This work assessed whether independent checking was possible; it did not create an interpreted water/non-water reference dataset.
-
-### Methane observation checks
-
-Notebook 11 examined the availability of Level-3-derived TROPOMI XCH₄ over the study area. Notebook 13F explored hypothetical source-area and wind combinations to understand detectability. These are observation-quality and scenario analyses, not measurements of local methane emissions.
-
-### ESA Biomass P-band pilot
-
-A 2 October 2026 ESA Biomass P-band image was processed in four polarizations (HH, HV, VH and VV). It was compared descriptively with Sentinel-1 from 30 September 2026 and Sentinel-2 from 7 October 2026. Because the images differ in date, sensor, geometry and polarization, this comparison does not establish which sensor is more accurate for detecting water.
-
 ## Main findings
 
 ### 1. The radar screening signal has a strong seasonal pattern
